@@ -1,5 +1,4 @@
 [book]
 authors = ["Amiya Behera"]
 language = "en"
-multilingual = false
 src = "src"
